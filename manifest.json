@@ -1,8 +1,8 @@
 
 {
   "id": "./",
-  "name": "rahgard travel planner",
-  "short_name": "rahgard",
+  "name": "راه‌گرد؛ دستیار هوشمند مدیریت سفر",
+  "short_name": "راه‌گرد",
   "description": "دستیار هوشمند مدیریت سفر، برنامه‌ریزی سفر، کشف جاذبه‌های گردشگری و مدیریت بودجه و غذا.",
   "lang": "fa",
   "dir": "rtl",
